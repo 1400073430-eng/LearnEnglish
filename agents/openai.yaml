@@ -1,0 +1,14 @@
+interface:
+  display_name: 英语单词学习教练
+  short_description: 按美式发音、词根、词族和复习规则系统讲解英语单词学习
+  default_prompt: Use $english-vocabulary-coach to explain and review this English
+    word using my preferred format.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
